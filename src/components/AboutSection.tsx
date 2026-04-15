@@ -20,7 +20,7 @@ const AboutSection = () => {
           </h2>
           <div className="space-y-4 text-muted-foreground font-light leading-relaxed">
             <p>
-              Au 83 Bd Ornano, 75018 Paris, La REcyclerie vous ouvre ses portes. C'est un lieu où chaque plat raconte une histoire, celle de produits de saison soigneusement sélectionnés et transformés avec amour. Notre cuisine est inventive, généreuse et profondément respectueuse de la nature, proposant des saveurs authentiques qui réchauffent le cœur. L'ambiance y est unique : un cadre chaleureux et verdoyant, empreint d'une énergie conviviale qui invite à la détente et au partage. Ici, la passion est palpable, de l'assiette au sourire de notre équipe. Nous créons plus qu'un repas ; nous offrons une expérience, un moment de pure évasion culinaire. Venez découvrir cette ode à la gourmandise responsable, un véritable havre de paix urbain.
+              Au 83 Bd Ornano, 75018 Paris, La REcyclerie vous ouvre ses portes. C'est un lieu où chaque plat raconte une histoire, celle de produits de saison soigneusement sélectionnés et transformés avec amour. Notre cuisine est inventive, généreuse et profondément respectueuse de la nature, proposant des saveurs authentiques qui réchauffent le cœur. L'ambiance y est unique : un cadre chaleureux et verdoyant, empreint d'une énergie conviviale qui invite à la détente et au partage. Ici, la passion est palpable, de l'assiette au sourire de notre équipe. Nous créons plus qu'un repas ; nous offrons une expérience, un moment de pure évasion culinaire. Venez découvrir cette ode à la gourmandise responsable, un véritable havre de paix urbain. Il était un homme petit et grand.
             </p>
           </div>
         </div>
